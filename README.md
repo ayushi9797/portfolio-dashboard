@@ -1,31 +1,35 @@
 # Portfolio Dashboard
 
-A live stock portfolio tracker built with Next.js, TypeScript, and Tailwind CSS.
+A live stock portfolio dashboard built for 8byte Technical Assignment.
 
-## Setup
+## Live Demo
 
-1. Install dependencies:
-```bash
-npm install
-```
-
-2. Run the development server:
-```bash
-npm run dev
-```
-
-3. Open [http://localhost:3000](http://localhost:3000)
+https://portfolio-dashboard-theta-ivory.vercel.app/
 
 ## Features
+
 - Live CMP fetched from Yahoo Finance every 15 seconds
-- P/E Ratio and EPS from Google Finance
+- 26 stocks across 6 sectors
+- Gain/Loss with green/red color coding
 - Sector-wise grouping with totals
-- Green/Red Gain/Loss indicators
-- Fully responsive layout
+- Auto-refresh without page reload
+- Responsive design
 
 ## Tech Stack
+
 - Next.js 14 (App Router)
 - TypeScript
 - Tailwind CSS
-- yahoo-finance2
-- axios + cheerio (Google Finance scraping)
+- Axios + Cheerio (scraping)
+- Vercel (deployment)
+
+## Setup
+
+```bash
+npm install --legacy-peer-deps
+npm run dev
+```
+
+## Challenges
+
+See CHALLENGES.md for technical challenges faced during development.
